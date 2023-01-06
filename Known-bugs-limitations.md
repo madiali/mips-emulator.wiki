@@ -1,0 +1,45 @@
+# Limitations
+
+## Table of contents
+
+- [UnmappedAddressException](#UnmappedAddressException)
+- [Some keys don't work in the GUI](#some-keys-dont-work-in-the-GUI)
+
+### UnmappedAddressException
+
+If you encounter an UnmappedAddressException and the error message displays an address between `0x100100FC` and `0x10020000` or between `0x100212BC` and `0x10030000`, this is because those addresses are unmapped in the project specification and probably your JSON file as well. For reference, here's the memory mapping scheme from the project.
+
+<img width="812" alt="image" src="https://user-images.githubusercontent.com/69875698/210907304-238f1ae2-0b6d-43bc-b055-a3f5be8bb65d.png">
+
+Note the gaps after data mem and screen mem. On the board, mapping to these locations will not cause any errors. But the emulator will throw an UnmappedAddressException because it uses arrays to store elements of dmem and smem, so it's not possible to load or store to an unmapped address.
+
+#### Solution
+
+Map the gap(s) in your JSON file. For example, if your program accesses an address in the gap after data memory, you can add `"endAddr" : "0x1001FFFC"` to the `DataMemory` object, which will then allow loads and stores within the gap. To our knowledge, this doesn't cause any unintended behavior, and your dmem `initFile` functions as it would otherwise.
+
+```
+{
+  "type": "DataMemory",
+  "startAddr": "0x10010000",
+  "endAddr": "0x1001FFFC",
+  "length": "0x00001000",
+  "initFile": {
+      "filepath": "dmem.mem",
+      "format": "hex"
+  }
+}
+```
+
+### Some keys don't work in the GUI
+
+Known affected keys:
+
+* All arrow keys
+* Spacebar
+* Home
+* End
+* Page up
+* Page down
+* Tab
+
+The JavaFX GUI uses the above keys, and perhaps others, for some actions in the GUI. For example, when the accelerometer sliders are active in the GUI, the left and right arrow keys will move the sliders **instead of** sending a scancode to the Keyboard object in the program. There doesn't seem to be a way around this besides not selecting GUI elements when intending to use these keys. We may add GUI buttons to replace these keys.
