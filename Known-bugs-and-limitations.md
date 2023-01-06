@@ -8,6 +8,7 @@
   - [Some keys don't work in the GUI](#some-keys-dont-work-in-the-GUI)
   - [Sprites bigger than 16x16](#sprites-bigger-than-16x16)
   - [Configurable clock speed](#configurable-clock-speed)
+  - [Sound](#sound)
 
 ### UnmappedAddressException
 
@@ -55,3 +56,7 @@ We don't support sprites bigger than 16x16.
 ### Configurable clock speed
 
 We don't support configurable clock speed yet. We currently throttle all programs to around 12.5 MHz, the clock speed used in project deployment on the board.
+
+### Sound
+
+We don't yet support sound.
