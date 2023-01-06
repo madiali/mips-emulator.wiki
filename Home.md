@@ -1,1 +1,3 @@
-Welcome to the mips-emulator wiki!
+# Table of contents
+
+* [Known bugs and limitations](https://github.com/madiali/mips-emulator/wiki/Known-bugs-and-limitations)
