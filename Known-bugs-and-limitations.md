@@ -55,7 +55,7 @@ We don't support sprites bigger than 16x16.
 
 ### Configurable clock speed
 
-We don't support configurable clock speed yet. We currently throttle all programs to around 12.5 MHz, the clock speed used in project deployment on the board.
+We don't support configurable clock speed. We currently throttle all programs to around 12.5 MHz, the clock speed used in project deployment on the board. The clock speed is probed during program execution. If it's above 12.5 MHz, a constant is adjusted to decrease the frequency. Otherwise, the constant is adjusted to increase the frequency.
 
 ### Sound
 
