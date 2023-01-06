@@ -6,6 +6,8 @@
 - Limitations
   - [UnmappedAddressException](#UnmappedAddressException)
   - [Some keys don't work in the GUI](#some-keys-dont-work-in-the-GUI)
+  - [Sprites bigger than 16x16](#sprites-bigger-than-16x16)
+  - [Configurable clock speed](#configurable-clock-speed)
 
 ### UnmappedAddressException
 
@@ -45,3 +47,11 @@ Known affected keys:
 * Tab
 
 The JavaFX GUI uses the above keys, and perhaps others, for some actions in the GUI. For example, when the accelerometer sliders are active in the GUI, the left and right arrow keys will move the sliders **instead of** sending a scancode to the Keyboard object in the program. There doesn't seem to be a way around this besides not selecting GUI elements when intending to use these keys. We may add GUI buttons to replace these keys.
+
+### Sprites bigger than 16x16
+
+We don't support sprites bigger than 16x16.
+
+### Configurable clock speed
+
+We don't support configurable clock speed yet.
