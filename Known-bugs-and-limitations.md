@@ -1,9 +1,11 @@
-# Limitations
+# Known bugs and limitations
 
 ## Table of contents
 
-- [UnmappedAddressException](#UnmappedAddressException)
-- [Some keys don't work in the GUI](#some-keys-dont-work-in-the-GUI)
+- Bugs
+- Limitations
+  - [UnmappedAddressException](#UnmappedAddressException)
+  - [Some keys don't work in the GUI](#some-keys-dont-work-in-the-GUI)
 
 ### UnmappedAddressException
 
