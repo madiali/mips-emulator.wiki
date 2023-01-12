@@ -55,7 +55,9 @@ We don't support sprites bigger than 16x16.
 
 ### Configurable clock speed
 
-We don't support configurable clock speed. We currently throttle all programs to around 12.5 MHz, the clock speed used in project deployment on the board. The clock speed is printed out to the terminal (assuming you started the program with `java -jar`) when you press the Pause button.
+We don't support configurable clock speed. We currently throttle all programs to around 12.5 MHz, the clock speed used in project deployment on the board, using a hardcoded constant not configurable from the GUI. This constant is `TARGET_CONSTANT` in [this file](https://github.com/madiali/mips-emulator/blob/main/src/main/java/GUI/controller/ExecuteAllThrottled.java) (src/main/java/GUI/controller/ExecuteAllThrottled.java).
+
+The clock speed is printed out to the terminal (assuming you started the program with `java -jar`) when you press the Pause button.
 
 ### Sound
 
