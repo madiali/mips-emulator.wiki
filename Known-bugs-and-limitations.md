@@ -5,6 +5,7 @@
 - Bugs
 - Limitations
   - [UnmappedAddressException](#UnmappedAddressException)
+  - [Render speed](#render-speed)
   - [Some keys don't work in the GUI](#some-keys-dont-work-in-the-GUI)
   - [Sprites bigger than 16x16](#sprites-bigger-than-16x16)
   - [Configurable clock speed](#configurable-clock-speed)
@@ -34,6 +35,14 @@ Map the gap(s) in your JSON file. For example, if your program accesses an addre
   }
 }
 ```
+
+### Render speed
+
+When you press Go, the tabs (Registers, Instruction/Data/Other Memory) are disabled and not updated because re-rendering any one of those tabs after each instruction executed slows execution to an unusable speed. In general, re-rendering anything in the GUI after **each** instruction executed slows execution immensely. The screen is able to be updated live during execution because only one sprite of the screen is changed when there is a `sw` to an address within Screen Memory. On the other hand, even if similar optimizations for tab rendering cause a speedup of similar magnitude (in our experience, they did not), speeds above 1 MHz are too fast to gain much valuable information from seeing tabs render live.
+
+In paused mode, everything is refreshed after a Step Forward.
+
+We hope to support breakpoints in the future to allow you to see values in Registers and Memory after execution of a specific instruction.
 
 ### Some keys don't work in the GUI
 
