@@ -3,6 +3,7 @@
 ## Table of contents
 
 - Bugs
+  - Exiting program[#exiting-program]
 - Limitations
   - [UnmappedAddressException](#UnmappedAddressException)
   - [Render speed](#render-speed)
@@ -11,6 +12,12 @@
   - [Configurable clock speed](#configurable-clock-speed)
   - [Sound](#sound)
   - [img/](#img)
+
+### Closing program
+
+If you click the close button in the window, the application might hang (you can Ctrl/Cmd+C in the terminal to actually exit).
+
+Please use File > Exit instead.
 
 ### UnmappedAddressException
 
