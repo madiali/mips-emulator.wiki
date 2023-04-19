@@ -3,7 +3,7 @@
 ## Table of contents
 
 - Bugs
-  - Exiting program[#exiting-program]
+  - [Exiting program](#exiting-program)
 - Limitations
   - [UnmappedAddressException](#UnmappedAddressException)
   - [Render speed](#render-speed)
