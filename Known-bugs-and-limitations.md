@@ -13,7 +13,7 @@
   - [Sound](#sound)
   - [img/](#img)
 
-### Closing program
+### Exiting program
 
 If you click the close button in the window, the application might hang (you can Ctrl/Cmd+C in the terminal to actually exit).
 
