@@ -77,4 +77,13 @@ The clock speed is printed out to the terminal (assuming you started the program
 
 ### Sound
 
-We don't yet support sound.
+We don't yet support `Sound` as a type in the JSON file to allow the sound value to be played, e.g.
+
+```
+{
+	"type": "Sound",
+	"startAddr": "0x10030008"
+},
+```
+
+Therefore, to see the Sound value in the Other Memory tab, map it with type `DataMemory`, as mentioned in the README in the section [Additional memory mappings](https://github.com/madiali/mips-emulator#additional-memory-mappings).
