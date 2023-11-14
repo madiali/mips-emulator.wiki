@@ -11,7 +11,6 @@
   - [Sprites bigger than 16x16](#sprites-bigger-than-16x16)
   - [Configurable clock speed](#configurable-clock-speed)
   - [Sound](#sound)
-  - [img/](#img)
 
 ### Exiting program
 
@@ -79,7 +78,3 @@ The clock speed is printed out to the terminal (assuming you started the program
 ### Sound
 
 We don't yet support sound.
-
-### img
-
-We use the `img/` directory to store `.bmp` files generated from the bitmap memory file. Since it's transient storage, the `img/` directory is deleted pretty much immediately ([source code](https://github.com/madiali/mips-emulator/blob/main/src/main/java/GUI/controller/VgaDisplayBMPController.java)). However, everything in the folder is deleted, so if you have a `img/` directory in the same location as the `JAR` executable, it will be deleted.
