@@ -17,7 +17,7 @@
 
 If you click the close button in the window, the application might hang (you can Ctrl/Cmd+C in the terminal to actually exit).
 
-Please use File > Exit instead.
+Please use File > Exit instead, or use Ctrl/Cmd+C after closing via the window's close button.
 
 ### UnmappedAddressException
 
